@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="シンプルで使いやすいタスク管理アプリ">
+    <title>Task Manager - シンプルなタスク管理</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Task Manager</h1>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">今日のタスクを整理しましょう</p>
+        </header>
+
+        <main>
+            <!-- タスク入力エリア -->
+            <div class="input-group">
+                <input type="text" id="task-input" placeholder="新しいタスクを入力..." aria-label="新しいタスクを入力">
+                <button id="add-btn">追加</button>
+            </div>
+
+            <!-- タスク一覧表示エリア -->
+            <ul id="task-list" aria-live="polite">
+                <!-- JavaScriptでタスクがここに追加されます -->
+            </ul>
+            
+            <!-- 空の状態のメッセージ -->
+            <div id="empty-message" class="empty-state">
+                タスクはありません。新しいタスクを追加してください。
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
